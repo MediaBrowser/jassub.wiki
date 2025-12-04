@@ -1,6 +1,6 @@
 ## Instructions for building on Windows
 
-This method uses the original library's provided scripts and Dockerfile.
+This method uses the original library's provided scripts and Dockerfile. git for windows must be pre-installed.
 
 1. Clone the git repository:
 
